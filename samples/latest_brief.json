@@ -1,0 +1,118 @@
+{
+  "role": "SDE",
+  "location": "chennai",
+  "summary": "The dataset contains 16 SDE postings in Chennai after broadening, with 7 postings from the last 30 days. Top employers are Amazon (4), ADCI MAA 15 SEZ (3), Hiret Consulting (2), Multi Recruit (1), and Genworx.Ai Technology Solutions Private Limited (1). Top skills are SQL and Generative AI (2 each), Machine Learning and AWS (1 each). Salary disclosure is absent, so comparable salary data is insufficient.",
+  "insights": [
+    {
+      "finding": "There are 16 postings for SDE roles in Chennai after broadening.",
+      "confidence": "high",
+      "postings_behind": 16
+    },
+    {
+      "finding": "There are 7 postings from the last 30 days.",
+      "confidence": "high",
+      "postings_behind": 7
+    },
+    {
+      "finding": "Amazon accounts for 4 postings.",
+      "confidence": "high",
+      "postings_behind": 4
+    },
+    {
+      "finding": "SQL appears in 2 postings.",
+      "confidence": "medium",
+      "postings_behind": 2
+    },
+    {
+      "finding": "Generative AI appears in 2 postings.",
+      "confidence": "medium",
+      "postings_behind": 2
+    },
+    {
+      "finding": "0 postings disclose salary, so comparable salary data is insufficient.",
+      "confidence": "high",
+      "postings_behind": 0
+    }
+  ],
+  "recommendations": {
+    "title": "SDE - Chennai",
+    "salary_band": "Comparable salary data is insufficient; no numeric salary band is recommended because salary currency and period are unknown.",
+    "skills": [
+      "SQL",
+      "Generative AI",
+      "Machine Learning",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "There are 16 total postings and 7 in the last 30 days, with Amazon and ADCI MAA 15 SEZ among the top employers."
+  },
+  "metrics": {
+    "posting_count": 16,
+    "postings_last_30_days": 7,
+    "top_employers": [
+      [
+        "Amazon",
+        4
+      ],
+      [
+        "ADCI MAA 15 SEZ",
+        3
+      ],
+      [
+        "Hiret Consulting",
+        2
+      ],
+      [
+        "Multi Recruit",
+        1
+      ],
+      [
+        "Genworx.Ai Technology Solutions Private Limited",
+        1
+      ]
+    ],
+    "compensation": {
+      "disclosed_postings": 0,
+      "disclosure_share": 0.0,
+      "median": null,
+      "middle_50_min": null,
+      "middle_50_max": null,
+      "currency": null,
+      "period": null
+    },
+    "top_skills": [
+      [
+        "SQL",
+        2
+      ],
+      [
+        "Generative AI",
+        2
+      ],
+      [
+        "Machine Learning",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ]
+    ],
+    "data_note": "Salary currency and period are not supplied consistently in the current normalized records; do not present numeric values as comparable until normalized."
+  },
+  "run_notes": {
+    "postings_analyzed": 16,
+    "insufficient_postings_after_two_broadenings": false,
+    "salary_comparability_note": "Salary currency and period are not supplied consistently in the current normalized records; do not present numeric values as comparable until normalized.",
+    "clarification_questions_and_answers": [],
+    "search_queries_and_result_counts": [],
+    "approved_search_query": "SDE",
+    "assumptions": [
+      "Adzuna result set represents the available sample, not the entire labor market.",
+      "Salary currency and pay period are not reliably provided in the current normalized records.",
+      "Skill counts are keyword-based and approximate."
+    ]
+  }
+}

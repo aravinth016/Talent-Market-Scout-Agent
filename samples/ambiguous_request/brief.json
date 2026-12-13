@@ -1,0 +1,149 @@
+{
+  "role": "software engineer",
+  "location": "chennai",
+  "summary": "The Chennai software engineer market shows 250 postings, with 89 in the last 30 days. Senior and lead roles dominate, top employers include RELX INC, Pearson, Cognizant Technology Solutions India Pvt Ltd, U.S. Bank, and Caterpillar, Inc. Key skills are Machine Learning, SQL, Python, AWS, Kubernetes, Azure, Generative AI, LLMs, and Docker. Salary data is not disclosed in any posting, so comparable salary benchmarks are unavailable.",
+  "insights": [
+    {
+      "finding": "Senior and leadership titles (Senior, Lead, Principal, Staff) are prevalent across the dataset.",
+      "confidence": "high",
+      "postings_behind": 250
+    },
+    {
+      "finding": "The top five employers (RELX INC, Pearson, Cognizant Technology Solutions India Pvt Ltd, U.S. Bank, Caterpillar, Inc.) account for 47 postings.",
+      "confidence": "high",
+      "postings_behind": 47
+    },
+    {
+      "finding": "Machine Learning is the most requested skill, appearing in 26 postings.",
+      "confidence": "high",
+      "postings_behind": 26
+    },
+    {
+      "finding": "SQL is requested in 23 postings.",
+      "confidence": "high",
+      "postings_behind": 23
+    },
+    {
+      "finding": "Python is requested in 14 postings.",
+      "confidence": "high",
+      "postings_behind": 14
+    }
+  ],
+  "recommendations": {
+    "title": "Senior Software Engineer",
+    "salary_band": "Comparable salary data is insufficient; no numeric salary band can be recommended.",
+    "skills": [
+      "Machine Learning",
+      "SQL",
+      "Python",
+      "AWS",
+      "Kubernetes",
+      "Azure",
+      "Generative AI",
+      "LLMs",
+      "Docker"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Favourable",
+    "reason": "250 total postings with 89 posted in the last 30 days indicate strong hiring activity."
+  },
+  "metrics": {
+    "posting_count": 250,
+    "postings_last_30_days": 89,
+    "top_employers": [
+      [
+        "RELX INC",
+        14
+      ],
+      [
+        "Pearson",
+        10
+      ],
+      [
+        "Cognizant Technology Solutions India Pvt Ltd",
+        9
+      ],
+      [
+        "U.S. Bank",
+        8
+      ],
+      [
+        "Caterpillar, Inc.",
+        6
+      ]
+    ],
+    "compensation": {
+      "disclosed_postings": 0,
+      "disclosure_share": 0.0,
+      "median": null,
+      "middle_50_min": null,
+      "middle_50_max": null,
+      "currency": null,
+      "period": null
+    },
+    "top_skills": [
+      [
+        "Machine Learning",
+        26
+      ],
+      [
+        "SQL",
+        23
+      ],
+      [
+        "Python",
+        14
+      ],
+      [
+        "AWS",
+        10
+      ],
+      [
+        "Kubernetes",
+        5
+      ],
+      [
+        "Azure",
+        5
+      ],
+      [
+        "Generative AI",
+        5
+      ],
+      [
+        "LLMs",
+        4
+      ],
+      [
+        "Docker",
+        3
+      ]
+    ],
+    "data_note": "Salary currency and period are not supplied consistently in the current normalized records; do not present numeric values as comparable until normalized."
+  },
+  "run_notes": {
+    "postings_analyzed": 250,
+    "insufficient_postings_after_two_broadenings": false,
+    "salary_comparability_note": "Salary currency and period are not supplied consistently in the current normalized records; do not present numeric values as comparable until normalized.",
+    "clarification_questions_and_answers": [
+      {
+        "questions": [
+          "What kind of engineer role do you mean?"
+        ],
+        "answers": {
+          "role": "software engineer",
+          "location": "chennai"
+        }
+      }
+    ],
+    "search_queries_and_result_counts": [],
+    "approved_search_query": "software engineer",
+    "preferred_currency": "INR",
+    "assumptions": [
+      "Adzuna result set represents the available sample, not the entire labor market.",
+      "Salary currency and pay period are not reliably provided in the current normalized records.",
+      "Skill counts are keyword-based and approximate."
+    ]
+  }
+}

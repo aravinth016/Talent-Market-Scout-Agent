@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+dist/
+build/
+
+# Local LangGraph long-term preferences
+data/preferences.sqlite
+data/preferences.sqlite-*
+

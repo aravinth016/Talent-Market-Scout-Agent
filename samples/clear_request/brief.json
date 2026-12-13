@@ -1,0 +1,158 @@
+{
+  "role": "software developer",
+  "location": "mumbai",
+  "summary": "The Mumbai software developer market shows strong demand with 250 postings, diverse skill requirements, and concentration among top employers, while salary data is insufficient for precise compensation guidance.",
+  "insights": [
+    {
+      "finding": "There are 250 software developer postings in Mumbai, with 32 new postings in the last 30 days, indicating active hiring.",
+      "confidence": "high",
+      "postings_behind": 218
+    },
+    {
+      "finding": "SQL and Machine Learning are the most frequently required skills, appearing in 26 and 24 postings respectively.",
+      "confidence": "high",
+      "postings_behind": 218
+    },
+    {
+      "finding": "DNEG leads with 24 postings, followed by Mercor (17) and Amazon (14), showing concentration among a few large employers.",
+      "confidence": "medium",
+      "postings_behind": 218
+    },
+    {
+      "finding": "Salary information is largely incomplete or estimated, with many postings lacking clear salary ranges, making compensation benchmarking unreliable.",
+      "confidence": "high",
+      "postings_behind": 218
+    },
+    {
+      "finding": "Roles span junior (1‑3 years) to senior (8‑12 years) experience levels, with many senior positions requiring extensive experience, potentially narrowing the talent pool.",
+      "confidence": "medium",
+      "postings_behind": 218
+    },
+    {
+      "finding": "Some postings mention remote or fully remote work, suggesting flexibility in work location.",
+      "confidence": "low",
+      "postings_behind": 218
+    }
+  ],
+  "recommendations": {
+    "title": "Software Developer",
+    "salary_band": "Comparable salary data is insufficient; no numeric salary band recommended.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "Angular",
+      "React",
+      "Spring",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Machine Learning",
+      "Full Stack"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "High volume of postings from multiple top employers and diverse skill requirements indicate strong demand, though salary data is insufficient for precise compensation benchmarking."
+  },
+  "metrics": {
+    "posting_count": 250,
+    "postings_last_30_days": 32,
+    "top_employers": [
+      [
+        "DNEG",
+        24
+      ],
+      [
+        "Mercor",
+        17
+      ],
+      [
+        "Amazon",
+        14
+      ],
+      [
+        "Qrata",
+        6
+      ],
+      [
+        "Acura Solution",
+        5
+      ]
+    ],
+    "compensation": {
+      "disclosed_postings": 0,
+      "disclosure_share": 0.0,
+      "median": null,
+      "middle_50_min": null,
+      "middle_50_max": null,
+      "currency": null,
+      "period": null
+    },
+    "top_skills": [
+      [
+        "SQL",
+        26
+      ],
+      [
+        "Machine Learning",
+        24
+      ],
+      [
+        "Python",
+        21
+      ],
+      [
+        "LLMs",
+        13
+      ],
+      [
+        "AWS",
+        4
+      ],
+      [
+        "Docker",
+        3
+      ],
+      [
+        "Kubernetes",
+        3
+      ],
+      [
+        "Azure",
+        3
+      ],
+      [
+        "Deep Learning",
+        1
+      ],
+      [
+        "NLP",
+        1
+      ]
+    ],
+    "data_note": "Salary currency and period are not supplied consistently in the current normalized records; do not present numeric values as comparable until normalized."
+  },
+  "run_notes": {
+    "postings_analyzed": 250,
+    "insufficient_postings_after_two_broadenings": false,
+    "salary_comparability_note": "Salary currency and period are not supplied consistently in the current normalized records; do not present numeric values as comparable until normalized.",
+    "clarification_questions_and_answers": [],
+    "search_queries_and_result_counts": [
+      {
+        "query": "software developer",
+        "unique_results": 250,
+        "pages_fetched": 5
+      }
+    ],
+    "approved_search_query": "software developer",
+    "preferred_currency": "INR",
+    "assumptions": [
+      "Adzuna result set represents the available sample, not the entire labor market.",
+      "Salary currency and pay period are not reliably provided in the current normalized records.",
+      "Skill counts are keyword-based and approximate."
+    ]
+  }
+}

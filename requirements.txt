@@ -1,0 +1,7 @@
+langgraph>=1.0,<2
+langchain-openai>=0.2,<2
+pydantic>=2,<3
+python-dotenv>=1,<2
+requests>=2.32,<3
+langgraph-checkpoint-sqlite>=2,<4
+streamlit>=1.38,<2
